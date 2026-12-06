@@ -7,14 +7,14 @@
     "sources": [
         {
             "type": "archive",
-            "url": "https://github.com/libgme/game-music-emu/archive/refs/tags/0.6.3.tar.gz",
-            "sha256": "4c5a7614acaea44e5cb1423817d2889deb82674ddbc4e3e1291614304b86fca0",
+            "url": "https://github.com/libgme/game-music-emu/archive/refs/tags/0.6.6.tar.gz",
+            "sha256": "26cc300d0259b694fa228502a51e5cda9c9897d6a82389fb93ce7a261511708d",
             "x-checker-data": {
                 "type": "anitya",
                 "project-id": 866,
                 "stable-only": true,
                 "url-template": "https://github.com/libgme/game-music-emu/archive/refs/tags/$version.tar.gz"
-          }
+            }
         }
     ]
 }
